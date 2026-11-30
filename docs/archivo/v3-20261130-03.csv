@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/rapida_1h:4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ:1795998747,fuera,rapida_1h,GROKTIMUS,4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ,1795998747,1796000400,188360,0.0001886,0.00019025941,stop,-2.8429232,-28.429232,False,False,,,384.9,188360,39959,-8.5,-2.2,1.36,1327,1.4,0.59,0
