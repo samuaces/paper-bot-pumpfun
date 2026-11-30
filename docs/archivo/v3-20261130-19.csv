@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/x2_1h:Ef762wN5dESWVoxpme57gBhJYXgL5mcsfmQLLiHcpump:1796056041,control,x2_1h,DRAKE,Ef762wN5dESWVoxpme57gBhJYXgL5mcsfmQLLiHcpump,1796056041,1796058000,25879,2.592e-05,2.592e-05,stop,-3.7500578,-37.500578,False,False,,,803.4,25879,10147,-5.5,9.8,3.89,44,0.12,0.73,0
