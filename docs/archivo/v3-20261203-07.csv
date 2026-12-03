@@ -1,0 +1,3 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/rapida_1h:8mHSGT9gjsYBL4ZSuL4epedZQKyZEerPfFkHueUnaD1y:1796273926,fuera,rapida_1h,NEX Ai,8mHSGT9gjsYBL4ZSuL4epedZQKyZEerPfFkHueUnaD1y,1796273926,1796274000,26240,2.623e-05,2.623e-05,stop,-3.1207546,-31.207546,False,False,,,15.4,26240,39483,70.9,13.5,4.07,1267,1.25,1,0
+fuera/relampago_15m:8mHSGT9gjsYBL4ZSuL4epedZQKyZEerPfFkHueUnaD1y:1796273926,fuera,relampago_15m,NEX Ai,8mHSGT9gjsYBL4ZSuL4epedZQKyZEerPfFkHueUnaD1y,1796273926,1796274000,26240,2.623e-05,2.623e-05,stop,-3.1207546,-31.207546,False,False,,,15.4,26240,39483,70.9,13.5,4.07,1267,1.25,1,0
