@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/relampago_15m:4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump:1796514252,control,relampago_15m,Satoshi,4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump,1796514252,1796515200,22325,2.235e-05,2.235e-05,tiempo,-1.0600345,-10.600345,False,False,,,864.5,22325,11199,6.8,-1.8,0.57,80,0.16,0.09,0
