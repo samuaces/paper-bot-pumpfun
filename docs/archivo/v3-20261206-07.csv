@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/relampago_15m:4vzYqvSUo2K5VthQ2PowTHsuY8o2tRiQDoyrF3Jpump:1796532246,control,relampago_15m,AOM,4vzYqvSUo2K5VthQ2PowTHsuY8o2tRiQDoyrF3Jpump,1796532246,1796533200,51882,5.194e-05,5.194e-05,tiempo,0.31913971,3.1913971,False,False,,,350.7,51882,13755,6,-1.4,1.58,196,0.25,0.97,0
