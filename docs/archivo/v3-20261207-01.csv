@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/relampago_15m:AqdGUDWapWqs4wKAicjFBnuF71g6bDWKAN4bNh2LSqkN:1796597095,fuera,relampago_15m,MONA,AqdGUDWapWqs4wKAicjFBnuF71g6bDWKAN4bNh2LSqkN,1796597095,1796598000,188522,0.0001885,0.00018965711,tiempo,-0.85754874,-8.5754874,False,False,,,197.7,188522,177129,25.4,-0,1.13,14349,35.81,0.99,0
