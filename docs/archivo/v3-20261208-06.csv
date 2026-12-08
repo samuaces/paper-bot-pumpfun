@@ -1,0 +1,3 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/relampago_15m:CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump:1796702326,control,relampago_15m,HolyBear,CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump,1796702326,1796702400,34038,3.403e-05,3.403e-05,objetivo,1.3585423,13.585423,True,False,,,15.7,34038,10912,38.3,-16,1.76,591,1.87,0.82,0
+control/rapida_1h:CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump:1796702326,control,rapida_1h,HolyBear,CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump,1796702326,1796702520,34038,3.403e-05,3.403e-05,stop,-2.8429232,-28.429232,False,False,,,15.7,34038,10912,38.3,-16,1.76,591,1.87,0.82,0
