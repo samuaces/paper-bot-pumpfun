@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/relampago_15m:9p73QZ5SWmDXpgpeyjgLjTmxJrCeyHJuaqCFwmcDhhJ:1796773471,fuera,relampago_15m,UBF,9p73QZ5SWmDXpgpeyjgLjTmxJrCeyHJuaqCFwmcDhhJ,1796773471,1796774400,38229,3.822e-05,3.8546578e-05,tiempo,0.10173798,1.0173798,False,False,,,15.4,38229,69196,27.7,1.9,1.92,3165,13.35,1,0
