@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/rapida_1h:G2yrxstXw6b2zhrtKd9eWP2AQCWgUGXRGvUG7JEr7mWA:1796809800,fuera,rapida_1h,WINTER,G2yrxstXw6b2zhrtKd9eWP2AQCWgUGXRGvUG7JEr7mWA,1796809800,1796810400,21136,2.113e-05,2.4371717e-05,stop,-2.8429232,-28.429232,False,False,,,15.5,21136,20674,170,12.7,2.71,4912,9.1,0.98,0
