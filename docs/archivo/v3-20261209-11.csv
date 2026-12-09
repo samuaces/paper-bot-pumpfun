@@ -1,0 +1,3 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/x2_1h:Bh1qGgFLQPZaVmbWxaW4QFzctt4g4gYcsywRmcARvjUq:1796803324,fuera,x2_1h,QRL,Bh1qGgFLQPZaVmbWxaW4QFzctt4g4gYcsywRmcARvjUq,1796803324,1796806924,87386,8.738e-05,8.8013694e-05,tiempo,0.87954609,8.7954609,False,False,,,137.5,87386,148420,18.5,1.4,2.07,10415,31.55,1,0
+fuera/rapida_1h:Bh1qGgFLQPZaVmbWxaW4QFzctt4g4gYcsywRmcARvjUq:1796803324,fuera,rapida_1h,QRL,Bh1qGgFLQPZaVmbWxaW4QFzctt4g4gYcsywRmcARvjUq,1796803324,1796806924,87386,8.738e-05,8.8013694e-05,tiempo,0.87954609,8.7954609,False,False,,,137.5,87386,148420,18.5,1.4,2.07,10415,31.55,1,0
