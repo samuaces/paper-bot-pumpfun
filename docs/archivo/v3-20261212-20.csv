@@ -1,0 +1,4 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/x2_24h:uDvy6EJ3m76FJxk51reJkfNb8VuJhNicK9mpxvYe1BH:1797095949,fuera,x2_24h,CASH,uDvy6EJ3m76FJxk51reJkfNb8VuJhNicK9mpxvYe1BH,1797095949,1797098460,20332,2.033e-05,2.0567123e-05,objetivo,8.9975705,89.975705,True,False,,,58.2,20332,30886,73.7,8.4,2.5,2481,2.58,1,0
+fuera/x2_1h:uDvy6EJ3m76FJxk51reJkfNb8VuJhNicK9mpxvYe1BH:1797095949,fuera,x2_1h,CASH,uDvy6EJ3m76FJxk51reJkfNb8VuJhNicK9mpxvYe1BH,1797095949,1797098460,20332,2.033e-05,2.0567123e-05,objetivo,8.9975705,89.975705,True,False,,,58.2,20332,30886,73.7,8.4,2.5,2481,2.58,1,0
+fuera/rapida_1h:uDvy6EJ3m76FJxk51reJkfNb8VuJhNicK9mpxvYe1BH:1797095949,fuera,rapida_1h,CASH,uDvy6EJ3m76FJxk51reJkfNb8VuJhNicK9mpxvYe1BH,1797095949,1797098460,20332,2.033e-05,2.0567123e-05,objetivo,4.2231779,42.231779,True,False,,,58.2,20332,30886,73.7,8.4,2.5,2481,2.58,1,0
