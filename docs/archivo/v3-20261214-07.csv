@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/rapida_1h:9yWgyQASWcHYKzSYh6uqszeo7apX8ijhidCTEy3myNje:1797223060,fuera,rapida_1h,NEX Ai,9yWgyQASWcHYKzSYh6uqszeo7apX8ijhidCTEy3myNje,1797223060,1797224460,20390,2.039e-05,2.0701977e-05,objetivo,4.2231779,42.231779,True,False,,,15.4,20390,30846,76.3,16.8,4.74,1619,1.23,1,0
