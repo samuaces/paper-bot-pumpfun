@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/relampago_15m:E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump:1797220807,control,relampago_15m,WEIGHTS,E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump,1797220807,1797220980,39971,4.004e-05,4.2686616e-05,objetivo,0.60868913,6.0868913,True,False,,,15.8,39971,12301,68.9,-19.8,1.99,4044,6.49,0.86,0
