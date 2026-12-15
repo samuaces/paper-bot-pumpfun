@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/rapida_1h:r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump:1797349654,control,rapida_1h,LUCI,r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump,1797349654,1797350400,125275,0.0001252,0.00013191103,stop,-2.8429232,-28.429232,False,False,,,649,125275,22884,-10.6,1.2,1.18,867,1.26,0.69,0
