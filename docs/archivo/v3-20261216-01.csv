@@ -1,0 +1,3 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/relampago_15m:Gj9bgRNbqBKxptbo3nbwmx8feRkWnJpxSAvGZUFH1fJz:1797375250,fuera,relampago_15m,🐱哈基咪,Gj9bgRNbqBKxptbo3nbwmx8feRkWnJpxSAvGZUFH1fJz,1797375250,1797376200,82491,8.249e-05,8.249e-05,tiempo,-0.26340999,-2.6340999,False,False,,,76.9,82491,62493,316,1.9,1.06,2612,2.94,0.99,0
+control/x2_1h:5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump:1797374097,control,x2_1h,MM,5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump,1797374097,1797376440,94711,9.474e-05,9.953645e-05,stop,-3.7500578,-37.500578,False,False,,,75.9,94711,18746,4.3,-13.5,5.29,8339,4.7,0.7,0
