@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/relampago_15m:7zDh91WY8AL6JG6NQyEeTFAjJeMYSK84wYPb9yzipump:1797464642,control,relampago_15m,XPAY,7zDh91WY8AL6JG6NQyEeTFAjJeMYSK84wYPb9yzipump,1797464642,1797465600,93521,9.352e-05,9.352e-05,tiempo,-0.046501557,-0.46501557,False,False,,,671.9,93521,17952,10.3,2.2,1.09,3995,0.12,0.99,0
