@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/relampago_15m:AzQjhkNEsCDeYcs1tnuhECq3Bv4xhy1p1kGXPgHBf5B8:1797493509,fuera,relampago_15m,BROKBTC,AzQjhkNEsCDeYcs1tnuhECq3Bv4xhy1p1kGXPgHBf5B8,1797493509,1797494460,37644,3.764e-05,3.8280311e-05,tiempo,0.89140236,8.9140236,False,False,,,141.7,37644,38180,84,7.4,1.26,757,1.16,1,0
