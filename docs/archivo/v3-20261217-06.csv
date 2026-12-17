@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+fuera/rapida_1h:64vUduzCUaCkpziMbn9YPSLY79z9sCYcuQ66g6fJ4Db9:1797478518,fuera,rapida_1h,Humanoit,64vUduzCUaCkpziMbn9YPSLY79z9sCYcuQ66g6fJ4Db9,1797478518,1797480000,58048,5.804e-05,6.0010059e-05,objetivo,4.2231779,42.231779,True,False,,,15.4,58048,16990,971,7.7,5.1,3153,4.13,0.99,0
