@@ -1,0 +1,2 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/relampago_15m:76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump:1797551364,control,relampago_15m,KATAKANA,76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump,1797551364,1797552300,22675,2.267e-05,2.7832833e-05,tiempo,0.024989613,0.24989613,False,False,,,137.3,22675,10072,-67.8,-8.4,1.24,3881,11.58,0.11,0
