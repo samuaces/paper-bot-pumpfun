@@ -1,0 +1,3 @@
+id,strat,exit,symbol,mint,t_in,t_out,mc_in,p_dex,p_ref,reason,pnl,pnl_pct,tp_done,ambiguous,sin_velas,corregida,f_age,f_mc,f_liq,f_h1,f_m5,f_bs,f_tx,f_turn,f_dd,f_soc
+control/x2_1h:eUdMhm5hm92RvJX3zvCZrrhfYRejkqc2eeRBJfqpump:1797635255,control,x2_1h,NOF,eUdMhm5hm92RvJX3zvCZrrhfYRejkqc2eeRBJfqpump,1797635255,1797638855,1232669,0.001232,0.001232,tiempo,-0.43524133,-4.3524133,False,False,,,326.4,1232669,69867,-0.9,0,0,1,0,0.99,0
+control/rapida_1h:eUdMhm5hm92RvJX3zvCZrrhfYRejkqc2eeRBJfqpump:1797635255,control,rapida_1h,NOF,eUdMhm5hm92RvJX3zvCZrrhfYRejkqc2eeRBJfqpump,1797635255,1797638855,1232669,0.001232,0.001232,tiempo,-0.43524133,-4.3524133,False,False,,,326.4,1232669,69867,-0.9,0,0,1,0,0.99,0
